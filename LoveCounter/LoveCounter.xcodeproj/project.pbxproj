@@ -1,0 +1,537 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F00000000000000000000401 /* LoveCounterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000101 /* LoveCounterApp.swift */; };
+		F00000000000000000000402 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000102 /* RootView.swift */; };
+		F00000000000000000000403 /* CounterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000103 /* CounterView.swift */; };
+		F00000000000000000000404 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000104 /* CalendarView.swift */; };
+		F00000000000000000000405 /* MilestonesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000105 /* MilestonesView.swift */; };
+		F00000000000000000000406 /* AddEditSpecialDayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000106 /* AddEditSpecialDayView.swift */; };
+		F00000000000000000000407 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000107 /* SettingsView.swift */; };
+		F00000000000000000000408 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000108 /* Theme.swift */; };
+		F00000000000000000000409 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000109 /* Assets.xcassets */; };
+		F00000000000000000000410 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000201 /* Models.swift */; };
+		F00000000000000000000411 /* DateMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000202 /* DateMath.swift */; };
+		F00000000000000000000412 /* MilestoneEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000203 /* MilestoneEngine.swift */; };
+		F00000000000000000000413 /* LoveStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000204 /* LoveStore.swift */; };
+		F00000000000000000000421 /* LoveCounterWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000301 /* LoveCounterWidget.swift */; };
+		F00000000000000000000422 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000201 /* Models.swift */; };
+		F00000000000000000000423 /* DateMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000202 /* DateMath.swift */; };
+		F00000000000000000000424 /* MilestoneEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000203 /* MilestoneEngine.swift */; };
+		F00000000000000000000425 /* LoveStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000204 /* LoveStore.swift */; };
+		F00000000000000000000426 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000108 /* Theme.swift */; };
+		F00000000000000000000431 /* LoveCounterWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F00000000000000000000021 /* LoveCounterWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F00000000000000000000062 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F00000000000000000000011;
+			remoteInfo = LoveCounterWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F00000000000000000000054 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F00000000000000000000431 /* LoveCounterWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F00000000000000000000020 /* LoveCounter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LoveCounter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F00000000000000000000021 /* LoveCounterWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LoveCounterWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F00000000000000000000101 /* LoveCounterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoveCounterApp.swift; sourceTree = "<group>"; };
+		F00000000000000000000102 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		F00000000000000000000103 /* CounterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterView.swift; sourceTree = "<group>"; };
+		F00000000000000000000104 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		F00000000000000000000105 /* MilestonesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MilestonesView.swift; sourceTree = "<group>"; };
+		F00000000000000000000106 /* AddEditSpecialDayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEditSpecialDayView.swift; sourceTree = "<group>"; };
+		F00000000000000000000107 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F00000000000000000000108 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		F00000000000000000000109 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F00000000000000000000201 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		F00000000000000000000202 /* DateMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateMath.swift; sourceTree = "<group>"; };
+		F00000000000000000000203 /* MilestoneEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MilestoneEngine.swift; sourceTree = "<group>"; };
+		F00000000000000000000204 /* LoveStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoveStore.swift; sourceTree = "<group>"; };
+		F00000000000000000000301 /* LoveCounterWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoveCounterWidget.swift; sourceTree = "<group>"; };
+		F00000000000000000000302 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F00000000000000000000052 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F00000000000000000000056 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F00000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000004 /* LoveCounter */,
+				F00000000000000000000005 /* Shared */,
+				F00000000000000000000006 /* LoveCounterWidget */,
+				F00000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F00000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000020 /* LoveCounter.app */,
+				F00000000000000000000021 /* LoveCounterWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F00000000000000000000004 /* LoveCounter */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000101 /* LoveCounterApp.swift */,
+				F00000000000000000000102 /* RootView.swift */,
+				F00000000000000000000103 /* CounterView.swift */,
+				F00000000000000000000104 /* CalendarView.swift */,
+				F00000000000000000000105 /* MilestonesView.swift */,
+				F00000000000000000000106 /* AddEditSpecialDayView.swift */,
+				F00000000000000000000107 /* SettingsView.swift */,
+				F00000000000000000000108 /* Theme.swift */,
+				F00000000000000000000109 /* Assets.xcassets */,
+			);
+			path = LoveCounter;
+			sourceTree = "<group>";
+		};
+		F00000000000000000000005 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000201 /* Models.swift */,
+				F00000000000000000000202 /* DateMath.swift */,
+				F00000000000000000000203 /* MilestoneEngine.swift */,
+				F00000000000000000000204 /* LoveStore.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F00000000000000000000006 /* LoveCounterWidget */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000301 /* LoveCounterWidget.swift */,
+				F00000000000000000000302 /* Info.plist */,
+			);
+			path = LoveCounterWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F00000000000000000000010 /* LoveCounter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F00000000000000000000031 /* Build configuration list for PBXNativeTarget "LoveCounter" */;
+			buildPhases = (
+				F00000000000000000000051 /* Sources */,
+				F00000000000000000000052 /* Frameworks */,
+				F00000000000000000000053 /* Resources */,
+				F00000000000000000000054 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F00000000000000000000061 /* PBXTargetDependency */,
+			);
+			name = LoveCounter;
+			productName = LoveCounter;
+			productReference = F00000000000000000000020 /* LoveCounter.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F00000000000000000000011 /* LoveCounterWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F00000000000000000000032 /* Build configuration list for PBXNativeTarget "LoveCounterWidget" */;
+			buildPhases = (
+				F00000000000000000000055 /* Sources */,
+				F00000000000000000000056 /* Frameworks */,
+				F00000000000000000000057 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LoveCounterWidget;
+			productName = LoveCounterWidget;
+			productReference = F00000000000000000000021 /* LoveCounterWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					F00000000000000000000010 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					F00000000000000000000011 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = F00000000000000000000030 /* Build configuration list for PBXProject "LoveCounter" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F00000000000000000000002;
+			productRefGroup = F00000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F00000000000000000000010 /* LoveCounter */,
+				F00000000000000000000011 /* LoveCounterWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F00000000000000000000053 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F00000000000000000000409 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F00000000000000000000057 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F00000000000000000000051 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F00000000000000000000401 /* LoveCounterApp.swift in Sources */,
+				F00000000000000000000402 /* RootView.swift in Sources */,
+				F00000000000000000000403 /* CounterView.swift in Sources */,
+				F00000000000000000000404 /* CalendarView.swift in Sources */,
+				F00000000000000000000405 /* MilestonesView.swift in Sources */,
+				F00000000000000000000406 /* AddEditSpecialDayView.swift in Sources */,
+				F00000000000000000000407 /* SettingsView.swift in Sources */,
+				F00000000000000000000408 /* Theme.swift in Sources */,
+				F00000000000000000000410 /* Models.swift in Sources */,
+				F00000000000000000000411 /* DateMath.swift in Sources */,
+				F00000000000000000000412 /* MilestoneEngine.swift in Sources */,
+				F00000000000000000000413 /* LoveStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F00000000000000000000055 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F00000000000000000000421 /* LoveCounterWidget.swift in Sources */,
+				F00000000000000000000422 /* Models.swift in Sources */,
+				F00000000000000000000423 /* DateMath.swift in Sources */,
+				F00000000000000000000424 /* MilestoneEngine.swift in Sources */,
+				F00000000000000000000425 /* LoveStore.swift in Sources */,
+				F00000000000000000000426 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F00000000000000000000061 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F00000000000000000000011 /* LoveCounterWidget */;
+			targetProxy = F00000000000000000000062 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F00000000000000000000041 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F00000000000000000000042 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F00000000000000000000043 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Love Counter";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lovecounter.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F00000000000000000000044 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Love Counter";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lovecounter.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F00000000000000000000045 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LoveCounterWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lovecounter.app.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F00000000000000000000046 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LoveCounterWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lovecounter.app.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F00000000000000000000030 /* Build configuration list for PBXProject "LoveCounter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00000000000000000000041 /* Debug */,
+				F00000000000000000000042 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F00000000000000000000031 /* Build configuration list for PBXNativeTarget "LoveCounter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00000000000000000000043 /* Debug */,
+				F00000000000000000000044 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F00000000000000000000032 /* Build configuration list for PBXNativeTarget "LoveCounterWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00000000000000000000045 /* Debug */,
+				F00000000000000000000046 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F00000000000000000000001 /* Project object */;
+}
