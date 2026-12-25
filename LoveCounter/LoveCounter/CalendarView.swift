@@ -152,11 +152,11 @@ struct CalendarView: View {
             VStack(spacing: 3) {
                 ZStack {
                     if isToday {
-                        Circle().fill(Theme.pink).frame(width: 28, height: 28)
+                        Circle().fill(Theme.accent).frame(width: 28, height: 28)
                     } else if isSelected {
                         Circle().fill(Color.primary.opacity(0.10)).frame(width: 28, height: 28)
                     } else if isStart {
-                        Circle().fill(Theme.pink.opacity(0.16)).frame(width: 28, height: 28)
+                        Circle().fill(Theme.accent.opacity(0.16)).frame(width: 28, height: 28)
                     }
 
                     Text("\(calendar.component(.day, from: day))")
@@ -165,7 +165,7 @@ struct CalendarView: View {
                             weight: isToday || isStart ? .bold : .regular,
                             design: .rounded
                         ))
-                        .foregroundStyle(isToday ? Color.white : (isStart ? Theme.pink : Color.primary))
+                        .foregroundStyle(isToday ? Color.white : (isStart ? Theme.accent : Color.primary))
                 }
                 .frame(height: 28)
 

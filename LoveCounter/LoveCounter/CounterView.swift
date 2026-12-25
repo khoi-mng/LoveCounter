@@ -94,16 +94,16 @@ struct CounterView: View {
                     .foregroundStyle(Color.white.opacity(0.92))
 
                 Text("since \(DateMath.mediumDate(store.data.startDate))")
-                    .font(.footnote)
-                    .foregroundStyle(Color.white.opacity(0.78))
-                    .padding(.top, 2)
+                    .font(.footnote.weight(.medium))
+                    .foregroundStyle(Theme.forest.opacity(0.85))
+                    .padding(.top, 10)
 
                 Text("\(breakdown.years)y · \(breakdown.months)m · \(breakdown.days)d")
                     .font(.caption2.weight(.medium))
-                    .foregroundStyle(Color.white.opacity(0.85))
+                    .foregroundStyle(Theme.forest)
                     .padding(.horizontal, 10)
                     .padding(.vertical, 4)
-                    .background(Capsule().fill(Color.white.opacity(0.16)))
+                    .background(Capsule().fill(Theme.forest.opacity(0.12)))
                     .padding(.top, 6)
             }
             .frame(maxWidth: .infinity)
@@ -126,7 +126,7 @@ struct CounterView: View {
             .padding(14)
         }
         .background(heroBackground)
-        .shadow(color: Theme.pink.opacity(0.32), radius: 20, x: 0, y: 12)
+        .shadow(color: Theme.forest.opacity(0.30), radius: 20, x: 0, y: 12)
     }
 
     private var heroBackground: some View {
@@ -142,7 +142,7 @@ struct CounterView: View {
             .overlay(alignment: .bottomTrailing) {
                 Image(systemName: "heart.fill")
                     .font(.system(size: 140))
-                    .foregroundStyle(Color.white.opacity(0.08))
+                    .foregroundStyle(Theme.forest.opacity(0.09))
                     .rotationEffect(.degrees(14))
                     .offset(x: 34, y: 44)
             }
@@ -171,7 +171,7 @@ struct CounterView: View {
         VStack(spacing: 2) {
             Text(value)
                 .font(.system(size: 24, weight: .bold, design: .rounded))
-                .foregroundStyle(Theme.pink)
+                .foregroundStyle(Theme.accent)
                 .minimumScaleFactor(0.6)
                 .lineLimit(1)
             Text(label)
@@ -218,7 +218,7 @@ struct CounterView: View {
                     VStack(alignment: .trailing, spacing: 0) {
                         Text(daysLeft == 0 ? "today" : "\(daysLeft)")
                             .font(daysLeft == 0 ? Font.headline : Font.title2.bold())
-                            .foregroundStyle(Theme.pink)
+                            .foregroundStyle(Theme.accent)
                         if daysLeft != 0 {
                             Text(daysLeft == 1 ? "day" : "days")
                                 .font(.caption2)
@@ -237,7 +237,7 @@ struct CounterView: View {
         HStack(alignment: .top, spacing: 12) {
             Image(systemName: "rectangle.3.group.fill")
                 .font(.title3)
-                .foregroundStyle(Theme.lilac)
+                .foregroundStyle(Theme.gold)
 
             VStack(alignment: .leading, spacing: 4) {
                 Text("Add the widget")

@@ -1,4 +1,5 @@
 # Generates LoveCounter/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png
+# Palette: dark green -> baby yellow, balanced roughly half and half.
 # Requires Windows PowerShell (System.Drawing).
 
 Add-Type -AssemblyName System.Drawing
@@ -15,15 +16,24 @@ $g.InterpolationMode = [System.Drawing.Drawing2D.InterpolationMode]::HighQuality
 $g.PixelOffsetMode = [System.Drawing.Drawing2D.PixelOffsetMode]::HighQuality
 
 $rect = New-Object System.Drawing.Rectangle(0, 0, $size, $size)
-$c1 = [System.Drawing.Color]::FromArgb(255, 255, 108, 150)
-$c2 = [System.Drawing.Color]::FromArgb(255, 148, 108, 255)
-$bg = New-Object System.Drawing.Drawing2D.LinearGradientBrush($rect, $c1, $c2, 45.0)
+
+# Palette: forest green -> leaf green -> baby yellow
+$forest = [System.Drawing.Color]::FromArgb(255, 10, 56, 36)
+$leaf   = [System.Drawing.Color]::FromArgb(255, 56, 122, 77)
+$yellow = [System.Drawing.Color]::FromArgb(255, 255, 240, 163)
+
+# Balanced gradient: dark green holds the top-left, baby yellow the bottom-right.
+$bg = New-Object System.Drawing.Drawing2D.LinearGradientBrush($rect, $forest, $yellow, 45.0)
+$blend = New-Object System.Drawing.Drawing2D.ColorBlend(5)
+$blend.Colors = [System.Drawing.Color[]]@($forest, $forest, $leaf, $yellow, $yellow)
+$blend.Positions = [single[]]@(0.0, 0.14, 0.50, 0.86, 1.0)
+$bg.InterpolationColors = $blend
 $g.FillRectangle($bg, $rect)
 
 $glowPath = New-Object System.Drawing.Drawing2D.GraphicsPath
-$glowPath.AddEllipse(170, 130, 700, 700)
+$glowPath.AddEllipse(170, 110, 700, 700)
 $glow = New-Object System.Drawing.Drawing2D.PathGradientBrush($glowPath)
-$glow.CenterColor = [System.Drawing.Color]::FromArgb(70, 255, 255, 255)
+$glow.CenterColor = [System.Drawing.Color]::FromArgb(40, 255, 255, 255)
 $glow.SurroundColors = @([System.Drawing.Color]::FromArgb(0, 255, 255, 255))
 $g.FillPath($glow, $glowPath)
 
@@ -36,6 +46,15 @@ $heart.AddBezier(512, 312, 528, 268, 576, 232, 640, 232)
 $heart.AddBezier(640, 232, 756, 232, 848, 320, 848, 452)
 $heart.AddBezier(848, 452, 848, 636, 652, 780, 512, 880)
 $heart.CloseFigure()
+
+# Soft dark green drop shadow under the heart so the white stays readable
+# where the gradient turns baby yellow.
+$shadow = New-Object System.Drawing.SolidBrush([System.Drawing.Color]::FromArgb(9, 6, 40, 25))
+for ($i = 0; $i -lt 24; $i++) {
+    $g.TranslateTransform(0, 2.5)
+    $g.FillPath($shadow, $heart)
+}
+$g.ResetTransform()
 
 $white = New-Object System.Drawing.SolidBrush([System.Drawing.Color]::FromArgb(255, 255, 255, 255))
 $g.FillPath($white, $heart)

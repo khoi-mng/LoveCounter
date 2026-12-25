@@ -7,31 +7,26 @@ struct AboutView: View {
                 VStack(spacing: 10) {
                     ZStack {
                         Circle()
-                            .fill(Theme.gradient)
+                            .fill(Theme.babyYellow)
                             .frame(width: 88, height: 88)
                         Image(systemName: "heart.fill")
                             .font(.system(size: 38, weight: .bold))
-                            .foregroundStyle(.white)
+                            .foregroundStyle(Theme.forest)
                     }
-                    .shadow(color: Theme.pink.opacity(0.28), radius: 12, y: 6)
+                    .shadow(color: Theme.honey.opacity(0.45), radius: 12, y: 6)
                     .padding(.bottom, 2)
 
-                    Text("Khi and Chuot")
+                    Text("Love Counter")
                         .font(.title2.bold())
 
-                    Text("Love Counter")
+                    Text("An app for and only for Khi and Chuot")
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
+                        .multilineTextAlignment(.center)
                 }
                 .frame(maxWidth: .infinity)
                 .padding(.vertical, 10)
                 .listRowBackground(Color.clear)
-            }
-
-            Section {
-                Text("A little home for Khi and Chuot's story: every day together, every anniversary and every milestone, counted with love.")
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
             }
 
             Section {

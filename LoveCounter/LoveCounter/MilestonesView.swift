@@ -152,7 +152,7 @@ struct SpecialDayRow: View {
             Text(day.emoji)
                 .font(.title3)
                 .frame(width: 38, height: 38)
-                .background(Circle().fill(Theme.mint.opacity(0.14)))
+                .background(Circle().fill(Theme.leaf.opacity(0.14)))
 
             VStack(alignment: .leading, spacing: 2) {
                 Text(day.title)

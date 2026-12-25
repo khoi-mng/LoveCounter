@@ -17,6 +17,6 @@ struct RootView: View {
                 .tabItem { Label("Milestones", systemImage: "sparkles") }
                 .tag(2)
         }
-        .tint(Theme.pink)
+        .tint(Theme.accent)
     }
 }

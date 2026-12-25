@@ -93,11 +93,11 @@ struct AddEditSpecialDayView: View {
                             .font(.title3)
                             .frame(width: 42, height: 42)
                             .background(
-                                Circle().fill(emoji == candidate ? Theme.pink.opacity(0.22) : Color.clear)
+                                Circle().fill(emoji == candidate ? Theme.accent.opacity(0.22) : Color.clear)
                             )
                             .overlay(
                                 Circle().strokeBorder(
-                                    emoji == candidate ? Theme.pink : Color.clear,
+                                    emoji == candidate ? Theme.accent : Color.clear,
                                     lineWidth: 1.5
                                 )
                             )

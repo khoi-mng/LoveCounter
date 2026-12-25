@@ -61,7 +61,7 @@ struct SettingsView: View {
                     NavigationLink {
                         AboutView()
                     } label: {
-                        Label("About Khi and Chuot", systemImage: "heart.circle.fill")
+                        Label("About", systemImage: "heart.circle.fill")
                     }
                 } footer: {
                     Text("Made for two. ❤️")

@@ -8,7 +8,7 @@ struct LoveCounterApp: App {
         WindowGroup {
             RootView()
                 .environmentObject(store)
-                .tint(Theme.pink)
+                .tint(Theme.accent)
         }
     }
 }
