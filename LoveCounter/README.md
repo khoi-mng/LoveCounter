@@ -2,7 +2,7 @@
 
 A small iOS app for two people: pick the day your story started, and it counts the days since — on the phone, on the Home Screen, and on the Lock Screen.
 
-Built to be sideloaded with **AltStore / AltServer** and a free Apple ID, which is why the widget keeps its own copy of the start date (see [The widget caveat](#the-widget-caveat)).
+Built to be signed with a free Apple ID — either straight from Xcode or through AltStore — which is why the widget keeps its own copy of the start date (see [The widget caveat](#the-widget-caveat)).
 
 - **iOS 17 or newer** (widgets use the iOS 17 WidgetKit APIs)
 - **SwiftUI + WidgetKit**, no third-party dependencies, no network, no accounts
@@ -66,9 +66,32 @@ Tools/make-icon.ps1             regenerates the app icon (Windows)
 
 ---
 
-## Option A — build the .ipa on GitHub (no Mac)
+## Build on your Mac (recommended)
 
-AltStore signs the app on your phone, so the build itself does **not** need a developer account or a Mac.
+You only need to change **one** value — the bundle identifier prefix.
+
+1. Open `LoveCounter.xcodeproj` in Xcode 15 or newer.
+2. Click the **LoveCounter** project (blue icon, not a target) → **Build Settings** → search `LOVECOUNTER_ID` → replace `com.yourname.lovecounter` with something unique, e.g. `com.alex.lovecounter`.
+   The app becomes `<value>` and the widget becomes `<value>.widget` automatically, so they can never drift apart.
+3. For **both** targets (*LoveCounter* and *LoveCounterWidget*) → **Signing & Capabilities** → set **Team** to your Apple ID. Leave *Automatically manage signing* on. A free Personal Team is fine.
+4. If iOS asks: **Settings → Privacy & Security → Developer Mode → On**, then restart the phone.
+5. Plug in the iPhone, pick it as the run destination, press **Run**.
+6. First launch will say *Untrusted Developer* → **Settings → General → VPN & Device Management → your Apple ID → Trust**.
+
+Free signing lasts **7 days**. Run it from Xcode again (or refresh through AltStore) to renew.
+
+### Making an .ipa on the Mac instead
+
+1. Set the destination to **Any iOS Device (arm64)** → *Product → Archive*.
+2. In the Organizer: *Distribute App → Custom → Copy App*, choose a folder.
+3. Put `LoveCounter.app` inside a folder named `Payload`, then zip `Payload`.
+4. AirDrop the `.ipa` to the phone and install it with AltStore.
+
+---
+
+## Option B — build in the cloud (no Mac needed)
+
+`.github/workflows/build-ipa.yml` builds an unsigned `.ipa` on GitHub's macOS runner. Skip it if you built above.
 
 1. Create a new **private** repository on GitHub and upload this folder (GitHub Desktop → *Add local repository* → *Publish*).
 2. Open the **Actions** tab → *Build unsigned IPA* → **Run workflow**.
@@ -76,21 +99,6 @@ AltStore signs the app on your phone, so the build itself does **not** need a de
 4. Install it with AltStore (next section).
 
 If the workflow fails, the log tells you which step. The project targets iOS 17 and builds with the Xcode that ships on `macos-15`.
-
----
-
-## Option B — build on a Mac
-
-1. Open `LoveCounter.xcodeproj` in Xcode 15 or newer.
-2. Select the **LoveCounter** target → *Signing & Capabilities*:
-   - Team: your Apple ID (Personal Team is fine)
-   - Change **Bundle Identifier** to something unique, e.g. `com.yourname.lovecounter`
-3. Select the **LoveCounterWidget** target and change its bundle identifier too — it **must** be the app's identifier plus `.widget`, e.g. `com.yourname.lovecounter.widget`.
-4. Plug in the iPhone, pick it as the run destination, press **Run**.
-
-Xcode's free signing installs the app directly and re-signs it every 7 days while you keep using Xcode.
-
-To make an `.ipa` instead: *Product → Archive* → *Distribute App* → *Custom* → *Copy App*, then zip the `.app` inside a folder named `Payload`.
 
 ---
 
@@ -150,7 +158,7 @@ If you would rather have day 0 on the first day, change `daysTogether` in `Share
 |---|---|
 | Names, start date | in the app (Settings) |
 | App name on the Home Screen | `INFOPLIST_KEY_CFBundleDisplayName` in the project settings |
-| Bundle identifiers | *Signing & Capabilities* of each target |
+| Bundle identifier | `LOVECOUNTER_ID` in the project's Build Settings |
 | Colours and gradients | `LoveCounter/Theme.swift` |
 | Emoji choices in the picker | `emojis` array in `AddEditSpecialDayView.swift` |
 | App icon | edit `Tools/make-icon.ps1`, run it, or drop your own `AppIcon-1024.png` into `LoveCounter/Assets.xcassets/AppIcon.appiconset/` |

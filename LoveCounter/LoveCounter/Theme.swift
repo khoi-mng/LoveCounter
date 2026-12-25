@@ -22,6 +22,28 @@ enum Theme {
         endPoint: .bottomTrailing
     )
 
+    // MARK: Widget palette (dark green -> baby yellow)
+
+    /// Deep forest green: top of the widget gradient, behind the white text.
+    static let forest = Color(red: 0.04, green: 0.22, blue: 0.14)
+    /// Mid green the dark green passes through on its way to the yellow.
+    static let leaf = Color(red: 0.22, green: 0.48, blue: 0.30)
+    /// Soft baby yellow: blooms toward the bottom of the widget.
+    static let babyYellow = Color(red: 1.00, green: 0.94, blue: 0.64)
+
+    /// Keeps the upper part dark green so the white text stays readable,
+    /// then blends into baby yellow toward the bottom.
+    static let widgetGradient = LinearGradient(
+        stops: [
+            .init(color: forest, location: 0.0),
+            .init(color: forest, location: 0.60),
+            .init(color: leaf, location: 0.82),
+            .init(color: babyYellow, location: 1.0)
+        ],
+        startPoint: .top,
+        endPoint: .bottom
+    )
+
     static func color(for kind: MilestoneKind) -> Color {
         switch kind {
         case .start: return pink

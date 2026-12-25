@@ -111,7 +111,7 @@ struct LoveWidgetEntryView: View {
         if isAccessory {
             Color.clear
         } else {
-            Theme.gradient
+            Theme.widgetGradient
         }
     }
 
@@ -173,8 +173,8 @@ struct LoveWidgetEntryView: View {
 
             if let next = entry.next {
                 Text("\(next.emoji) \(next.title)")
-                    .font(.system(size: 9, weight: .medium))
-                    .foregroundStyle(Color.white.opacity(0.75))
+                    .font(.system(size: 9, weight: .semibold))
+                    .foregroundStyle(Theme.forest.opacity(0.9))
                     .lineLimit(1)
             }
         }

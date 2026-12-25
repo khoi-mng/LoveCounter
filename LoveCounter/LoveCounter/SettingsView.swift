@@ -58,8 +58,11 @@ struct SettingsView: View {
                 }
 
                 Section {
-                    LabeledContent("Version", value: "1.0")
-                    LabeledContent("Storage", value: "On this iPhone")
+                    NavigationLink {
+                        AboutView()
+                    } label: {
+                        Label("About Khi and Chuot", systemImage: "heart.circle.fill")
+                    }
                 } footer: {
                     Text("Made for two. ❤️")
                 }
